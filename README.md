@@ -13,6 +13,9 @@
   <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe">
     <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-6d28d9?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o SiteMaster" />
   </a>
+  <a href="Tutorial-SiteMaster.pdf">
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+  </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/sitemaster?style=for-the-badge&label=vers%C3%A3o&color=4f7cff" alt="Versão" />
   <img src="https://img.shields.io/github/downloads/rilker/sitemaster/total?style=for-the-badge&label=downloads&color=f59e0b" alt="Downloads" />
@@ -41,6 +44,10 @@
 > Use para criar modelos a partir de sites que você tem autorização para usar. Troque marca, fotos e textos antes de publicar: o conteúdo original pertence ao dono do site.
 
 ---
+
+## 📖 Como usar
+
+Veja o **[tutorial em PDF](Tutorial-SiteMaster.pdf)** com o passo a passo e imagens de cada tela do SiteMaster: o que cada botão faz, como comprar e ativar e as dúvidas mais comuns.
 
 ## 📥 Como instalar
 
