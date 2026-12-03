@@ -1,0 +1,73 @@
+<p align="center">
+  <img src="assets/logo-sitemaster.png" width="110" alt="SiteMaster" />
+</p>
+
+<h1 align="center">SiteMaster</h1>
+
+<p align="center">
+  <b>Transforme qualquer site em um modelo seu, pronto para editar.</b><br/>
+  Captura fiel · Várias páginas · Comparação lado a lado · Código organizado · Exportação em ZIP
+</p>
+
+<p align="center">
+  <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe">
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-6d28d9?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o SiteMaster" />
+  </a>
+  <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+  <img src="https://img.shields.io/github/v/release/rilker/sitemaster?style=for-the-badge&label=vers%C3%A3o&color=4f7cff" alt="Versão" />
+  <img src="https://img.shields.io/github/downloads/rilker/sitemaster/total?style=for-the-badge&label=downloads&color=f59e0b" alt="Downloads" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-captura.png" width="820" alt="Tela de captura do SiteMaster" />
+</p>
+
+---
+
+## ✨ O que ele faz
+
+| | Recurso | Para que serve |
+|---|---|---|
+| 🌐 | **Captura fiel** | Cole o endereço: ele abre o site, rola até o fim e salva a página **como ela aparece**, com imagens, estilos e fontes. |
+| 📄 | **Várias páginas** | Segue os links internos e já liga uma página na outra na cópia. |
+| 🔍 | **Comparar lado a lado** | Original e cópia juntos, em **desktop, tablet e celular**, com a **% de semelhança** medida pixel a pixel. |
+| 🧾 | **Ver o código** | O código da página original e o da cópia lado a lado. |
+| ⚠️ | **O que não deu para copiar** | Cada arquivo que faltou e cada parte que dependia de JavaScript, **com o motivo explicado**. |
+| 🧹 | **Código organizado** | HTML e CSS quebrados em linhas e separados em pastas, prontos para editar (inclusive com IA). |
+| 📦 | **Exportar** | Gera um ZIP com o site pronto para publicar em qualquer hospedagem. |
+
+**Funciona no seu computador:** sem mensalidade de servidor e sem depender de IA. Depois de capturar, dá para trabalhar sem internet.
+
+> Use para criar modelos a partir de sites que você tem autorização para usar. Troque marca, fotos e textos antes de publicar: o conteúdo original pertence ao dono do site.
+
+---
+
+## 📥 Como instalar
+
+1. **[Clique aqui para baixar](https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe)** o `SiteMaster.exe`. É um arquivo só, não precisa instalar nada.
+2. Dê dois cliques para abrir.
+3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
+
+**Requisitos:** Windows 10 ou 11, 64 bits.
+
+---
+
+## 💳 Planos
+
+| Plano | Preço |
+|---|---|
+| **Teste** (tudo liberado, 2 exportações) | 7 dias grátis |
+| **Mensal** (30 dias) | R$ 39,90 |
+| **Vitalícia** | R$ 297,00 |
+
+Para comprar, abra o SiteMaster → aba **Licença** → clique no plano que você quer. O WhatsApp abre com a mensagem pronta.
+
+<p align="center">
+  <img src="assets/tela-licenca.png" width="820" alt="Tela de licença do SiteMaster" />
+</p>
+
+---
+
+<p align="center">
+  Criado por <a href="https://github.com/rilker"><b>Rylker Andrade</b></a> · © 2026
+</p>
