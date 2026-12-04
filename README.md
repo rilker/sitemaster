@@ -27,6 +27,18 @@
 
 ---
 
+## 📥 Como instalar
+
+**[Baixar o instalador do SiteMaster](https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster-Instalador-1.0.0.exe)** (Windows 10 e 11, 7 dias grátis)
+
+1. Dê dois cliques no arquivo baixado.
+2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
+3. Clique em **Instalar** e depois em **Concluir**.
+
+<sub>Para conferir o arquivo (SHA-256): `d7a4c77609282a69e846f01ef057b3df7839cda4385d205db81fc347fb9d4337`</sub>
+
+---
+
 ## ✨ O que ele faz
 
 | | Recurso | Para que serve |
