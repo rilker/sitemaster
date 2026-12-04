@@ -61,16 +61,6 @@
 
 Veja o **[tutorial em PDF](Tutorial-SiteMaster.pdf)** com o passo a passo e imagens de cada tela do SiteMaster: o que cada botão faz, como comprar e ativar e as dúvidas mais comuns.
 
-## 📥 Como instalar
-
-1. **[Clique aqui para baixar](https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe)** o `SiteMaster.exe`. É um arquivo só, não precisa instalar nada.
-2. Dê dois cliques para abrir.
-3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
-
-**Requisitos:** Windows 10 ou 11, 64 bits.
-
----
-
 ## 💳 Planos
 
 | Plano | Preço |
