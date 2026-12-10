@@ -29,6 +29,11 @@
 
 ## 📥 Como instalar
 
+<p>
+  <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
+  <a href="https://github.com/rilker/sitemaster/releases"><img src="https://img.shields.io/github/downloads/rilker/sitemaster/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
+</p>
+
 **[Baixar o instalador do SiteMaster](https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
