@@ -29,20 +29,17 @@
 
 ## 📥 Como instalar
 
-<p>
-  <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
-  <a href="https://github.com/rilker/sitemaster/releases"><img src="https://img.shields.io/github/downloads/rilker/sitemaster/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
-</p>
-
 **[Baixar o instalador do SiteMaster](https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
 
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
+
 🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
 
-<sub>Para conferir o arquivo (SHA-256): `3b3113018d77ab86c6264f83efb8a5d41755a4fb28ac47dded6f24ec80df76c3`</sub>
+<sub>Para conferir o arquivo (SHA-256): `d39934407eb30293217813f9986ee18a89ce6eed1432548fd02a10178be7ae9d`</sub>
 
 ---
 
